@@ -1,5 +1,5 @@
 body {
-    background:  linear-gradient(135deg, rgb(9, 5, 49), rgb(171, 165, 248));
+    background:  linear-gradient(180deg, rgb(69, 69, 69), rgb(0, 0, 0));
     display: flex;
     font-family: 'Poppins';
     justify-content: center;
@@ -9,17 +9,17 @@ body {
 }
 
 .calculadora {
-    background-color: rgb(50, 57, 119);
+    background-color: rgb(21, 16, 93),;
     padding: 20px;
     border-radius: 20px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    box-shadow: 0px 10px 25px rgba(255, 255, 255, 0.5);
     width: 320px;
 }
 
 .calculadora h1{
     text-align: center;
     display: flex;
-    color:#00ffb3;
+    color:#ffffff;
     margin-bottom: 15px;
     font-weight: 600px;
 }
@@ -33,13 +33,13 @@ body {
     border-radius: 10px;
     border: none;
     outline: none;
-    background: #c8c8ff;
+    background: #ffffff;
     color: #000e09;
     margin-bottom: 15px;
 }
 
 .display label {
-    color: #00ffb3;
+    color: #ffffff;
     margin-bottom: 15px;    
 }
 
